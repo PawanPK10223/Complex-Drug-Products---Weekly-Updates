@@ -1,0 +1,219 @@
+{
+ "date": "2026-12-18",
+ "theme": "Depot behavior and injection-site biology",
+ "short": "Depot & injection site",
+ "intro": "The depot is not a passive pellet: the host’s foreign-body response (macrophages, fibrous capsule, new vessels) and the injection route reshape how fast drug leaves it, for crystal suspensions and PLGA microspheres alike.",
+ "papers": [
+  {
+   "id": "darville-2014",
+   "cat": "crystal",
+   "heading": "Host inflammation reshapes paliperidone palmitate release in rat muscle",
+   "takeaway": "A macrophage envelope clumped the prodrug crystals and slowed dissolution after day 1, giving near zero-order input and a late Tmax (168 h).",
+   "authors": "Darville N, van Heerden M, Vynckier A, et al.",
+   "title": "Intramuscular administration of paliperidone palmitate extended-release injectable microsuspension induces a subclinical inflammatory reaction modulating the pharmacokinetics in rats.",
+   "journal": "J Pharm Sci",
+   "year": 2014,
+   "ref": "103(7):2072–2087",
+   "doi": "10.1002/jps.24014",
+   "full": false,
+   "access": "Not open access at the publisher; OpenAlex lists a copy in the KU Leuven Lirias repository, which could not be reached.",
+   "pmc": "",
+   "kind": "Collaboration",
+   "orgs": [
+    {
+     "name": "KU Leuven, Drug Delivery and Disposition",
+     "type": "Academic"
+    },
+    {
+     "name": "Janssen R&D, Beerse (Johnson & Johnson)",
+     "type": "Industry"
+    }
+   ],
+   "who": "KU Leuven, Drug Delivery and Disposition (Darville, Annaert, Van den Mooter) with Janssen Research & Development, Drug Safety Sciences, Beerse (van Heerden, Vynckier, De Meulder, Sterkens). Corresponding and senior author: Guy Van den Mooter, KU Leuven.",
+   "context": "Paliperidone palmitate (palmitate ester prodrug of paliperidone), the drug of Janssen’s monthly IM schizophrenia suspension (Invega Sustenna). The abstract does not say whether the test batch was the marketed product.",
+   "varied": "One suspension (Dv50 = 1.09 µm), followed over time. The variable is the time course of the host response, not a formulation change.",
+   "methods": "Particle size and morphology checked before injection. Single IM dose in Wistar rats. Injection sites studied by histology, immunohistochemistry (CD68 macrophages, CD31 vessels) and TEM; retrieved depot checked by X-ray diffraction. Plasma paliperidone profiles were linked to the tissue picture.",
+   "findings": [
+    "Injection trauma caused acute inflammation (about 24 h) that turned into a chronic, subclinical granulomatous reaction driven by the solid particles.",
+    "A dense CD68+ macrophage envelope made the particles agglomerate, and dissolution slowed after 24 h. Apparent absorption became near zero-order until 96 h, and Tmax came late, at 168 h.",
+    "Macrophages engulfed large fractions of the depot, so cells became part of the release pathway.",
+    "CD31+ vessels grew radially into the inflammatory rim from 72 h, which the authors think kept absorption capacity high enough to sustain plasma levels.",
+    "No solid-state change of the prodrug was found in the retrieved depot."
+   ],
+   "why": "The flat, late-peaking PK of a prodrug crystal suspension is not set by particle dissolution alone. After day 1, macrophage infiltration, particle clumping and new vessels decide the release rate, so in vitro dissolution can only describe the first phase.",
+   "limits": [
+    "One particle size in one species, so the paper does not show how formulation variables change the host response.",
+    "Read from the abstract only: doses, group sizes and PK parameters beyond those above are unconfirmed here."
+   ],
+   "next": [
+    {
+     "label": "Darville 2016, J Control Release",
+     "doi": "10.1016/j.jconrel.2016.03.041",
+     "full": false,
+     "note": "Same KU Leuven–Janssen team. Clodronate liposomes (macrophage depletion) and sunitinib (anti-angiogenic) both slowed paliperidone input, a causal test of the idea above."
+    },
+    {
+     "label": "Darville 2016, Toxicol Pathol",
+     "doi": "10.1177/0192623315618291",
+     "full": false,
+     "note": "Time course of the granulomatous reaction, its cytokines (IL-1β, MCP-1, VEGF) and lymphatic uptake, which contributed little to absorption."
+    }
+   ]
+  },
+  {
+   "id": "paquette-2014",
+   "cat": "crystal",
+   "heading": "Foreign-body response to aripiprazole and olanzapine pamoate crystals",
+   "takeaway": "The tissue reaction depended on the API, jumped at 100 mg or more per site and was worse SC than IM; olanzapine pamoate was milder than aripiprazole.",
+   "authors": "Paquette SM, Dawit H, Hickey MB, et al.",
+   "title": "Long-acting atypical antipsychotics: characterization of the local tissue response.",
+   "journal": "Pharm Res",
+   "year": 2014,
+   "ref": "31(8):2065–2077",
+   "doi": "10.1007/s11095-014-1308-4",
+   "full": true,
+   "access": "Open access (CC BY).",
+   "pmc": "PMC4153971",
+   "kind": "Industry",
+   "orgs": [
+    {
+     "name": "Alkermes, Inc.",
+     "type": "Industry"
+    }
+   ],
+   "who": "All six authors at Alkermes, Inc., Waltham, MA. Corresponding author: Sara Montminy Paquette; senior (last) author: Daniel R. Deaver, both Alkermes.",
+   "context": "Aripiprazole monohydrate (the drug form in Otsuka/Lundbeck’s Abilify Maintena) and olanzapine pamoate monohydrate (the drug form in Lilly’s Zyprexa Relprevv), for schizophrenia and bipolar disorder. Alkermes made both crystal forms in-house; these were not the marketed products.",
+   "varied": [
+    "API: two poorly soluble drugs, size-matched (aripiprazole monohydrate Dv10/50/90 = 1/5/13 µm; olanzapine pamoate 2.8/7.4/16.0 µm), both too large for macrophages to engulf.",
+    "Dose per site: 3, 10, 30, 100 and 300 mg in 1 mL in rats.",
+    "Route and site in monkeys: IM (gluteal or gastrocnemius; 15 or 120 mg/kg) vs SC (dorsal; 120 mg/kg).",
+    "Vehicle held constant: 2–3% sodium CMC with 0.1–0.2% polysorbate 20 in buffered or normal saline."
+   ],
+   "methods": "Single-dose GLP study in 18 cynomolgus monkeys plus 4 vehicle controls, with histopathology at day 30 and after a 20-day recovery. In Sprague-Dawley rats, SC intrascapular injection; injection-site weight at day 10 across doses; then a day 1–21 time course at 100 and 300 mg (n = 3 per time and dose). Depot fluid assayed for 13 cytokines (Bio-Plex); blood immune cells by flow cytometry. No PK was measured.",
+   "findings": [
+    "In monkeys, SC aripiprazole caused chronic-active inflammation in every animal (4/4 at day 30, three severe; 2/2 severe at day 50), with injection-site masses of 1.5–14 cm². IM 120 mg/kg gave it in 2 of 4 at day 30 and none at day 50. The SC reaction was clearly stronger than IM.",
+    "In rats, both drugs showed a threshold: injection-site mass rose sharply at ≥100 mg per site, but stayed low up to 30 mg.",
+    "Aripiprazole: a fibrous capsule by day 3 enclosing a growing fluid-filled cavity. At 100 mg it shrank to a nodule by day 21; at 300 mg it kept growing through day 21.",
+    "Olanzapine pamoate peaked around day 7 and then resolved to a nodule by day 14, with lower IL-1β, IL-6 and MIP-3α than aripiprazole. Even 300 mg olanzapine pamoate (about 143 mg free base) gave a milder reaction than 100 mg aripiprazole, so mass alone does not explain it.",
+    "Cytokine sequence: IL-1α/β, IL-6 and MIP-3α early (day 1, gone after day 7), then TNFα and RANTES (days 7–14), with VEGF high from day 1 to day 21 for aripiprazole.",
+    "Vehicle alone or soluble sodium pamoate caused no reaction, and nothing changed in blood immune cells or serum cytokines: the response stayed local."
+   ],
+   "why": "The injection-site reaction depends on the API itself, the drug mass per site (with a threshold) and the tissue (SC worse than IM). Since that capsule and fluid are the environment the crystals dissolve in, dose volume, site and API choice are design levers for release, not only for tolerability.",
+   "limits": [
+    "No PK, so the link between the tissue response and drug release is not measured.",
+    "Rats were dosed SC, while both products are given IM; group sizes were small (n = 3 per time point)."
+   ],
+   "next": [
+    {
+     "label": "Ho 2022, J Control Release",
+     "doi": "10.1016/j.jconrel.2021.12.011",
+     "full": false,
+     "note": "Dankook University (academic). Entecavir palmitate crystals of 0.8–22.6 µm in rats; larger particles drew thicker fibrous isolation, left more drug at the site and gave lower exposure."
+    },
+    {
+     "label": "Malavia 2026, J Control Release",
+     "doi": "10.1016/j.jconrel.2026.115177",
+     "full": false,
+     "note": "UConn, FDA Office of Generic Drugs and Simulations Plus. Depo-Provera and Q1/Q2-equivalent medroxyprogesterone acetate suspensions in rabbits; PEG 3350 supplier and process changes altered depot structure, macrophage infiltration and release."
+    }
+   ]
+  },
+  {
+   "id": "vantklooster-2010",
+   "cat": "crystal",
+   "heading": "Rilpivirine nanosuspension: IM vs SC depots and lymph-node reservoirs",
+   "takeaway": "Same nanosuspension, different route: IM gave an early spike and faster washout, SC a flatter, longer profile, and draining lymph nodes held drug.",
+   "authors": "van ‘t Klooster G, Hoeben E, Borghys H, et al.",
+   "title": "Pharmacokinetics and disposition of rilpivirine (TMC278) nanosuspension as a long-acting injectable antiretroviral formulation.",
+   "journal": "Antimicrob Agents Chemother",
+   "year": 2010,
+   "ref": "54(5):2042–2050",
+   "doi": "10.1128/AAC.01529-09",
+   "full": true,
+   "access": "",
+   "pmc": "PMC2863620",
+   "kind": "Industry",
+   "orgs": [
+    {
+     "name": "Tibotec BVBA and J&J Pharmaceutical R&D (Johnson & Johnson)",
+     "type": "Industry"
+    }
+   ],
+   "who": "Johnson & Johnson. Tibotec BVBA, Mechelen (van ‘t Klooster, van Velsen, Baert) and Johnson & Johnson Pharmaceutical Research and Development, Beerse (Hoeben, Borghys, Looszova, Bouche). Senior (last) author: Lieven Baert, Tibotec.",
+   "context": "Rilpivirine (TMC278), an HIV-1 NNRTI, as a once-monthly injectable for treatment and pre-exposure prophylaxis. An early preclinical package for the rilpivirine LA nanosuspension that was later developed for clinical use.",
+   "varied": "Route (IM biceps femoris vs SC thoracic in rats; IM vs SC in dogs), species (rat vs beagle dog) and dose (rats 5 and 20 mg/kg; dogs 5 mg/kg, and 200 or 400 mg in a 3-month GLP study). The formulation was fixed: wet-milled nanosuspension stabilized with poloxamer 338, median particle size 194 nm (D90 479 nm), at 25 or 100 mg/mL.",
+   "methods": "Single IM or SC doses, with an IV solution as reference for absolute bioavailability. Plasma sampled to 8 weeks in rats and to 6 months in dogs. Drug measured at the injection site, in draining and distant lymph nodes, spleen, thymus and other tissues. Injection sites assessed clinically, by ultrasound and by histology.",
+   "findings": [
+    "Rats: IM gave about twice the Cmax of SC (70.6 vs 42.0 ng/mL at 5 mg/kg; 158 vs 72.9 ng/mL at 20 mg/kg) with similar AUC over 56 days, and bioavailability of 72–78% for both routes.",
+    "Dogs, 5 mg/kg: IM peaked at 619 ng/mL within 0.5 h, while SC peaked at 31.4 ng/mL. IM plasma fell below 1 ng/mL by 3 months; SC stayed at 2–3 ng/mL at 3 months and was flatter over 6 months. In the GLP study, IM spikes above 2,000 ng/mL appeared within 0.33–1 h, which the authors attribute to nanoparticles reaching the circulation directly.",
+    "Release from the depot was essentially complete (IM absolute bioavailability about 100% in dogs), yet much drug remained at the site at 3 months (IM muscle 142,000 ng/g; SC skin 223,000 ng/g). Muscle emptied faster than skin by 6 months (11,500 vs 143,000 ng/g).",
+    "Lymph nodes draining the IM site held far more drug than plasma at 1 month (iliac node 6,495 ng/g vs 11.3 ng/mL in plasma), falling to 3–6 times plasma beyond 3 months. Activated macrophages were seen in the nodes, and the authors propose macrophage uptake that forms secondary depots.",
+    "Tolerability was good: white drug deposits, granulomatous after SC and multifocal after IM, that shrank with minimal inflammation by 3 months."
+   ],
+   "why": "The same nanosuspension behaves differently by route: IM muscle gave a fast early peak and quicker washout, while SC gave a flatter, longer profile. For nanosized crystals, part of the dose can leave the depot as particles, either into blood (early spike) or via macrophages to lymph nodes, so particle size and route set both burst and tail.",
+   "limits": [
+    "Only one particle size and one stabilizer, so the route effect cannot be separated from nanoparticle escape.",
+    "Macrophage transport to the nodes is inferred, not shown directly; a few table values in the paper do not match its text, so the numbers above are those stated consistently."
+   ],
+   "next": [
+    {
+     "label": "Jucker 2017, J Control Release",
+     "doi": "10.1016/j.jconrel.2017.10.017",
+     "full": false,
+     "note": "GSK imaging group. MRI and MALDI imaging of cabotegravir LA depots in rats: the IM depot swelled about 3–7-fold by day 2 (SC about 1-fold), macrophages entered and took up drug, and day-2 depot volume and surface correlated with early plasma levels."
+    }
+   ]
+  },
+  {
+   "id": "tracy-1999",
+   "cat": "plga",
+   "heading": "PLG microspheres degrade faster in vivo than in vitro",
+   "takeaway": "PLG degraded faster in vivo than in vitro; end group mattered more than molecular weight, and zinc carbonate slowed degradation.",
+   "authors": "Tracy MA, Ward KL, Firouzabadian L, et al.",
+   "title": "Factors affecting the degradation rate of poly(lactide-co-glycolide) microspheres in vivo and in vitro.",
+   "journal": "Biomaterials",
+   "year": 1999,
+   "ref": "20(11):1057–1062",
+   "doi": "10.1016/s0142-9612(99)00002-2",
+   "full": false,
+   "access": "Not open access.",
+   "pmc": "",
+   "kind": "Industry",
+   "orgs": [
+    {
+     "name": "Alkermes, Inc.",
+     "type": "Industry"
+    }
+   ],
+   "who": "Alkermes Inc., Cambridge, MA, per the PubMed record, which gives the affiliation of the corresponding author, Mark A. Tracy (Alkermes). It does not list the other six authors’ affiliations, including the last author, Y. Zhang.",
+   "context": "PLG microspheres with and without encapsulated recombinant human growth hormone (rhGH) and the sparingly soluble salt zinc carbonate. Context, not stated in the abstract: Alkermes and Genentech’s Nutropin Depot was an rhGH–zinc PLG microsphere product of this period.",
+   "varied": "PLG chemistry (polymer end group and molecular weight), encapsulated zinc carbonate, encapsulated rhGH, and the setting (in vivo vs in vitro).",
+   "methods": "Degradation rate constants from the fall in polymer molecular weight over time, measured by gel-permeation chromatography, for microspheres recovered in vivo and incubated in vitro. The abstract does not name the species, injection site or release medium.",
+   "findings": [
+    "Degradation was faster in vivo than in vitro.",
+    "End-group chemistry was the main control of degradation rate; molecular weight mattered less.",
+    "Zinc carbonate slowed the degradation of some PLGs.",
+    "The abstract gives no rate constants or fold-differences."
+   ],
+   "why": "Standard in vitro buffers underestimate how fast PLGA hydrolyzes at the injection site, so release tests tuned in vitro alone will run slow. Choosing an acid- or capped-end polymer moves degradation more than changing its molecular weight. A basic salt such as zinc carbonate slowing degradation fits the idea that neutralizing acidic degradation products damps autocatalysis inside the microsphere (an interpretation, not tested here).",
+   "limits": [
+    "Read from the abstract only: the polymers’ exact lactide:glycolide ratios, end groups, molecular weights and the in vivo model are unconfirmed here.",
+    "What speeds degradation in vivo (tissue fluid, cells, local pH) is not resolved by this study."
+   ],
+   "next": [
+    {
+     "label": "Doty 2017, J Control Release",
+     "doi": "10.1016/j.jconrel.2017.03.031",
+     "full": false,
+     "note": "University of Michigan (Schwendeman lab) with FDA Office of Generic Drugs. Triamcinolone acetonide PLGA microspheres recovered from SC cage implants in rats: hydrolysis, mass loss and release ran much faster in vivo, and a high-MW ester-capped PLGA switched to an osmotic pore-diffusion mechanism not seen in vitro."
+    },
+    {
+     "label": "Ogawa 1988, Chem Pharm Bull",
+     "doi": "10.1248/cpb.36.2576",
+     "full": false,
+     "note": "Title and record only. In vivo release of leuprolide acetate from PLA and PLGA microcapsules and the in vivo degradation of those polymers in rats, early groundwork for leuprolide depot microcapsules."
+    }
+   ]
+  }
+ ]
+}

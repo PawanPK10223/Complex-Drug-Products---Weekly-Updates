@@ -1,0 +1,235 @@
+{
+ "date": "2026-12-25",
+ "theme": "In vitro release methods and IVIVC",
+ "short": "Release methods & IVIVC",
+ "intro": "A release method is only useful if it separates formulations that behave differently in vivo, and for both crystal suspensions and PLGA microspheres the method’s hydrodynamics, membranes and media decide whether it can. This week: how stabilizers and media interact in flow-through testing, how dissolution and solubility predict PK, which apparatus discriminates particle size, and a Level A IVIVC for Q1/Q2-equivalent microspheres made by different processes.",
+ "papers": [
+  {
+   "id": "rudd-2020",
+   "cat": "crystal",
+   "heading": "Stabilizer polymers and medium ionic strength shape nanosuspension release in USP-4",
+   "takeaway": "In salty media, long-chain hydrophilic stabilizers lose their water layer, particles cluster and release slows, so medium ionic strength is a method variable.",
+   "authors": "Rudd ND, Reibarkh M, Fang R, et al.",
+   "title": "Interpreting in vitro release performance from long-acting parenteral nanosuspensions using USP-4 dissolution and spectroscopic techniques.",
+   "journal": "Mol Pharm",
+   "year": 2020,
+   "ref": "17(5):1734–1747",
+   "doi": "10.1021/acs.molpharmaceut.0c00208",
+   "full": false,
+   "access": "Not open access.",
+   "pmc": "",
+   "kind": "Industry",
+   "orgs": [
+    {
+     "name": "Merck & Co., Inc.",
+     "type": "Industry"
+    }
+   ],
+   "who": "All seven authors at Merck & Co., Inc.: Analytical Sciences and Analytical R&D (Rahway, NJ) and Sterile & Specialty Products (Kenilworth, NJ). Senior (last) author: William P. Forrest, Merck Sterile & Specialty Products; the PubMed record does not mark a corresponding author.",
+   "context": "Crystalline nanosuspensions of a poorly water-soluble (BCS II/IV) drug for long-acting parenteral use. The abstract names neither the API nor a product.",
+   "varied": "The stabilizing polymer (polymers with extended hydrophilic chains, and polymers with hydrophobic segments that bind the crystal surface) and the ionic strength of the release medium.",
+   "methods": "Nanosuspensions run in a continuous flow-through cell (USP-4). Polymer behavior in the media probed by 1D ¹H NMR and 2D NOESY; polymer–crystal interaction probed by solution- and solid-state spectroscopy. No in vivo work is described.",
+   "findings": [
+    "USP-4 gave clearly different API release profiles across stabilizers, traced to salt effects on the stability of the polymer-coated particles.",
+    "In media of higher ionic strength, stabilizers with long hydrophilic chains lost their hydrogen-bonded water layer and associated with themselves more. Steric repulsion between particles fell, and release slowed.",
+    "How strongly the polymer’s hydrophobic part bound the crystal surface also changed dissolution.",
+    "The abstract gives no release rates or particle sizes."
+   ],
+   "why": "In a nanosuspension the stabilizer is active during release: its hydration, which depends on the medium’s salt content, decides whether particles stay apart or cluster, and so how much surface is dissolving. Medium ionic strength is therefore a method variable that can create or hide formulation differences, and stabilizer choice is a release lever as well as a stability one.",
+   "limits": [
+    "In vitro only, so whether these stabilizer effects appear at the injection site is untested.",
+    "Read from the abstract only: the API, polymer identities, concentrations and release numbers are unconfirmed here."
+   ],
+   "next": [
+    {
+     "label": "Forrest 2018, AAPS PharmSciTech",
+     "doi": "10.1208/s12249-017-0842-x",
+     "full": false,
+     "note": "The same Merck group’s method paper. USP 2, dialysis and reverse dialysis sacs, and USP-4 compared for nanosuspensions of two coded BCS II compounds; USP-4 won on in vivo-like hydrodynamics and easy sink conditions."
+    },
+    {
+     "label": "Rudd 2020, Mol Pharm (flow-NMR)",
+     "doi": "10.1021/acs.molpharmaceut.9b00958",
+     "full": false,
+     "note": "Merck. Doravirine nanosuspensions made by low- and high-energy wet media milling with assorted excipients, run in USP-4 with on-line ¹H NMR that tracked the drug and each excipient."
+    }
+   ]
+  },
+  {
+   "id": "nguyen-2021",
+   "cat": "crystal",
+   "heading": "Surfactant type in bedaquiline microsuspensions: dissolution and solubility track rat PK",
+   "takeaway": "At the same particle size, TPGS vs poloxamers changed early rat exposure; dissolution rate and solubility in the vehicle can rank stabilizers before animal work.",
+   "authors": "Nguyen V, Bevernage J, Darville N, et al.",
+   "title": "Linking in vitro intrinsic dissolution rate and thermodynamic solubility with pharmacokinetic profiles of bedaquiline long-acting aqueous microsuspensions in rats.",
+   "journal": "Mol Pharm",
+   "year": 2021,
+   "ref": "18(3):952–965",
+   "doi": "10.1021/acs.molpharmaceut.0c00948",
+   "full": false,
+   "access": "Not open access; the Ghent University repository copy is restricted to UGent users.",
+   "pmc": "",
+   "kind": "Collaboration",
+   "orgs": [
+    {
+     "name": "Janssen R&D, Beerse (Johnson & Johnson)",
+     "type": "Industry"
+    },
+    {
+     "name": "Ghent University, Lab of Medical Biochemistry and Clinical Analysis",
+     "type": "Academic"
+    }
+   ],
+   "who": "Mostly industry. Janssen Research & Development, Beerse: Drug Product Development (Bevernage, Darville, Tistaert) and Quantitative Sciences (Rossenu). Ghent University, Laboratory of Medical Biochemistry and Clinical Analysis (Van Bocxlaer). First author Vy Nguyen and senior (last) author An Vermeulen list both Ghent and Janssen Quantitative Sciences. The record does not mark a corresponding author.",
+   "context": "Bedaquiline, Janssen’s anti-tuberculosis drug (marketed orally as Sirturo), here as experimental LAI aqueous microsuspensions given IM and SC.",
+   "varied": "Stabilizing surfactant (TPGS, poloxamer 338, poloxamer 188) at a similar particle size distribution; route (IM vs SC); and, in vitro, surfactant type and concentration in the medium, comparing a biorelevant medium with the formulation vehicle.",
+   "methods": "Intrinsic dissolution rate (IDR) and thermodynamic solubility of bedaquiline measured in both media types. Rat PK after IM and SC injection; Cmax, Tmax and AUC compared with the in vitro values.",
+   "findings": [
+    "Surfactant type changed rat PK even though particle size was similar, and the authors link this to surfactant effects on IDR and/or solubility.",
+    "The formulations fell into two groups: TPGS vs the poloxamers.",
+    "Most PK differences (Cmax, Tmax, AUC) occurred in the first 21 days after dosing, the period in which the particles are expected to dissolve.",
+    "With surfactant present, the biorelevant medium and the formulation vehicle mostly gave no significant difference, so the simpler medium was preferred for predicting PK.",
+    "The abstract gives no numbers."
+   ],
+   "why": "At fixed particle size, the stabilizer still shifts early exposure, most likely because surfactant in the depot changes the drug’s local solubility and dissolution rate. IDR and solubility measured in the formulation’s own vehicle are a quick way to rank stabilizers by likely PK effect before animal studies.",
+   "limits": [
+    "One API in one species; whether the TPGS-vs-poloxamer split holds in larger animals or humans is open.",
+    "Read from the abstract only: doses, surfactant levels and the size of the PK differences are unconfirmed here."
+   ],
+   "next": [
+    {
+     "label": "Jain 2024, J Pharm Sci",
+     "doi": "10.1016/j.xphs.2024.02.013",
+     "full": false,
+     "note": "Gilead (Analytical Development, Formulation, DMPK). Two accelerated USP 2 methods, a suspension cup with moderate agitation for the early phases and a high paddle speed for the terminal phase, finished within 48 h and were time-scaled to about 1,800 h in vivo. Level A IVIVCs against rat deconvolution were validated for single-agent and combination LAI suspensions of coded APIs."
+    },
+    {
+     "label": "Wan 2026, J Pharm Sci",
+     "doi": "10.1016/j.xphs.2026.104277",
+     "full": false,
+     "note": "Gilead. Bootstrapping of individual PK profiles to build IVIVCs for four LAI aqueous suspensions that capture between-subject variability rather than means."
+    }
+   ]
+  },
+  {
+   "id": "bao-2022",
+   "cat": "crystal",
+   "heading": "Which apparatus discriminates particle size in Q1/Q2-equivalent MPA suspensions",
+   "takeaway": "USP 4 with a semisolid adapter discriminated size and was the most reproducible; matching composition and particle size still did not match the reference product’s release.",
+   "authors": "Bao Q, Wang X, Zou Y, et al.",
+   "title": "In vitro release testing method development for long-acting injectable suspensions.",
+   "journal": "Int J Pharm",
+   "year": 2022,
+   "ref": "622:121840",
+   "doi": "10.1016/j.ijpharm.2022.121840",
+   "full": true,
+   "access": "Author manuscript free in PubMed Central.",
+   "pmc": "PMC9236550",
+   "kind": "Collaboration",
+   "orgs": [
+    {
+     "name": "University of Connecticut, School of Pharmacy (Burgess lab)",
+     "type": "Academic"
+    },
+    {
+     "name": "U.S. FDA, Office of Generic Drugs",
+     "type": "Regulatory"
+    }
+   ],
+   "who": "Academic–regulatory. University of Connecticut School of Pharmacy (Bao, X. Wang, Burgess) with the FDA Office of Generic Drugs, Office of Research and Standards (Zou, Y. Wang). Senior (last) author: Diane J. Burgess, UConn; the PubMed record gives first author Quanying Bao’s e-mail as the contact.",
+   "context": "Medroxyprogesterone acetate (MPA) for contraception. Reference listed drug: Depo-SubQ Provera 104 (Pfizer), a 3-monthly SC suspension with no FDA-recommended release method.",
+   "varied": [
+    "Drug particle size in three Q1/Q2-equivalent suspensions (same composition and concentration as the RLD): F1 with as-received micronized MPA (about 13 µm); F2 with MPA recrystallized from acetone–water for larger particles (same melting point, enthalpy and solid form); F3 made by probe-sonicating F1 for smaller particles.",
+    "The release method: dialysis sacs (Float-A-Lyzer, 100 or 1,000 kD), USP 2 with enhancer cells, USP 2 with an in-house adapter, and USP 4 with semisolid adapters at 2, 4 and 8 mL/min."
+   ],
+   "methods": "Excipients bought for the RLD formula included PEG 3350, polysorbate 80, PVP K17, methionine, methyl- and propylparaben and phosphate salts. Size by laser diffraction (Dv10/50/90). All tests at 37 °C in 1% SDS media: dialysis in 300 mL PBS at 100 rpm; enhancer cells (4 cm², glass-fiber membrane) in 150 mL PBS at 120 rpm; in-house adapter (3.14 cm²) in 500 mL at 100 rpm; USP 4 with 50 µL suspension in a 1 mm membrane-free semisolid adapter, 500 mL. In vitro only.",
+   "findings": [
+    "Dialysis ran longest (over 100 days) but barely separated RLD from F1: not at all with 100 kD sacs and only slightly with 1,000 kD. The authors blame loss of sink conditions inside the sac.",
+    "Enhancer cells released over about 2 weeks and separated RLD from F1, with RSD within 15% after day 5. The in-house adapter ran about 1 month and gave the widest margin between profiles, but was the most variable.",
+    "USP 4 with the semisolid adapter released over about 1 week, discriminated, and was the most reproducible (RSD under 5%); flow rate (2–8 mL/min) made no difference.",
+    "The three discriminating methods all gave the release order F3 > RLD > F1 > F2, against the size order F3 < F1 < F2: smaller particles released faster.",
+    "The RLD released faster than F1 and F2 although its particles were close to F2’s and larger than F1’s. The authors point to excipient source or particle aggregation, so Q1/Q2 sameness plus particle size did not fix the release rate.",
+    "The FDA-recommended methods for marketed LAI suspensions last 45 min to 2 days, far shorter than the products’ weeks-to-months duration in vivo."
+   ],
+   "why": "For crystal suspensions, the test geometry decides what you see: a membrane over an unstirred suspension slows release and widens differences, while a membrane-free flow-through cell is faster and more reproducible. A quality-control test that runs for minutes cannot support an IVIVC for a 3-month product; tests that run for weeks can. Matching composition and particle size is not enough to match a reference product’s release.",
+   "limits": [
+    "No in vivo data, so which method is biorelevant is not tested here (the follow-up below does that).",
+    "Particle-size values appear only in a figure, and 1% SDS media are far from tissue fluid."
+   ],
+   "next": [
+    {
+     "label": "Bao 2023, Int J Pharm",
+     "doi": "10.1016/j.ijpharm.2023.122642",
+     "full": false,
+     "note": "The same UConn–FDA team. Four Q1/Q2-equivalent MPA suspensions differing in particle size and PEG source were tested with USP 2 enhancer cells and USP 4 semisolid adapters and dosed in rabbits. Level A IVIVCs held with the USP 4 data, which the authors call the first IVIVC for LAI aqueous suspensions."
+    },
+    {
+     "label": "Bao 2021, AAPS J",
+     "doi": "10.1208/s12248-021-00566-0",
+     "full": false,
+     "note": "The same team. Q1/Q2-equivalent MPA suspensions from API recrystallized by solvent evaporation or antisolvent, and from two sources of the main excipient. Release depended on particle size, morphology, crystallinity, residual solvent in the API and excipient source."
+    }
+   ]
+  },
+  {
+   "id": "shen-2015",
+   "cat": "plga",
+   "heading": "Level A IVIVC for risperidone PLGA microspheres made by different processes",
+   "takeaway": "Same composition, different process: porosity and size shifted burst and duration, and a USP 4 Level A IVIVC predicted Risperdal Consta in rabbits.",
+   "authors": "Shen J, Choi S, Qu W, et al.",
+   "title": "In vitro-in vivo correlation of parenteral risperidone polymeric microspheres.",
+   "journal": "J Control Release",
+   "year": 2015,
+   "ref": "218:2–12",
+   "doi": "10.1016/j.jconrel.2015.09.051",
+   "full": true,
+   "access": "Author manuscript free in PubMed Central.",
+   "pmc": "PMC4721561",
+   "kind": "Collaboration",
+   "orgs": [
+    {
+     "name": "University of Connecticut, School of Pharmacy (Burgess lab)",
+     "type": "Academic"
+    },
+    {
+     "name": "U.S. FDA, Office of Generic Drugs",
+     "type": "Regulatory"
+    }
+   ],
+   "who": "Academic–regulatory. University of Connecticut School of Pharmacy (Shen, Burgess) with the FDA Office of Generic Drugs (Choi, Qu, Wang). Corresponding and senior author: Diane J. Burgess, UConn. Funded by FDA’s Office of Research and Standards (1U01FD004931-01).",
+   "context": "Risperidone (schizophrenia) in PLGA microspheres modelled on Janssen’s Risperdal Consta, which was tested alongside. The question is a generic one: do compositionally equivalent microspheres behave the same?",
+   "varied": [
+    "Manufacturing process at fixed composition (Evonik PLGA 7525 DLG 6E, 75:25 by its product code, chosen to match the molecular weight of Risperdal Consta’s polymer; drug loading about 37%).",
+    "F1 and F2: dichloromethane (DCM) o/w emulsion, homogenized at 3,400 rpm for 2 min; dry sieving after freeze-drying (F1) vs wet sieving before it (F2).",
+    "F3 and F4: PLGA in ethyl acetate with risperidone in benzyl alcohol; vortex at 1,200 rpm for 10 s (F3) vs homogenization at 3,400 rpm for 30 s (F4); solvent extraction in 2.5% ethyl acetate overnight at 4 °C and a 25% ethanol wash."
+   ],
+   "methods": "Drug loading, Tg, porosity, laser-diffraction size, SEM and residual solvent. In vitro: sample-and-separate (10 mg in 250 mL 10 mM PBS pH 7.4, or HEPES with 0.02% polysorbate 20; 37 °C, 100 rpm) and USP 4 (10 mg mixed with 1 mm glass beads in 12 mm cells, 250 mL PBS pH 7.4, 8 mL/min, 37 °C). In vivo: rabbits, IM 1.92 mg/kg (n = 6 per formulation) and an IV risperidone reference (0.2 mg/kg); Loo–Riegelman deconvolution; Level A point-to-point IVIVC, built on F2–F4 and tested externally on F1 and Risperdal Consta.",
+   "findings": [
+    "Same composition, different microspheres: loading (36.5–37.7%) and Tg (41–43 °C) matched, but porosity rose from 43–46% for the DCM batches (Risperdal Consta 44%) to 55% (F3) and 62% (F4). DCM particles were smooth spheres; ethyl acetate particles were irregular with dents; F4 was smaller than the others, whose volume D50 was about 100 µm.",
+    "In vitro (sample-and-separate, PBS): DCM batches had a 10–14% burst, a longer lag and a plateau near day 40; ethyl acetate batches had under 3% burst and a plateau near day 33. USP 4 ranked F3 and F4 faster than F1 and F2, and the smaller-particle batches (F1, F4) released faster early.",
+    "USP 4 IVIVCs reached correlation coefficients above 0.97. Internal prediction error averaged 6.5% for AUC but 37% for Cmax (−53% to +35%), which the authors called inconclusive.",
+    "External validation was good: F1 Cmax −4.6% and AUC 10.6%; Risperdal Consta Cmax 7.9% and AUC 0.08%.",
+    "Sample-and-separate also correlated (R² 0.95–0.96) but discriminated less and predicted Cmax worse; the microspheres aggregated in PBS."
+   ],
+   "why": "For PLGA microspheres, process alone (solvent system, mixing energy, sieving) shifts porosity and size enough to change burst, lag and duration, so Q1/Q2 equivalence does not guarantee equal release. A USP 4 method that detects those differences also predicted in vivo release in an animal model, which is the basis for IVIVC-supported generic development of Risperdal Consta-type products. The early burst, and so Cmax, stayed the hardest part to predict.",
+   "limits": [
+    "Rabbit model only; the authors note a human PK study would be needed.",
+    "Cmax prediction was limited by the early (5 h) sample capturing the burst rather than the true absorption peak."
+   ],
+   "next": [
+    {
+     "label": "D’Souza 2014, Prog Biomater",
+     "doi": "10.1007/s40204-014-0029-4",
+     "full": false,
+     "note": "University of Kentucky (DeLuca lab); two authors also list Sunovion and Evonik. Four SC risperidone microsphere formulations in 50:50 or 75:25 PLGA tested by a modified dialysis method at 37 °C. The 50:50 batches released faster both in vitro and in vivo, and Level A IVIVCs reached R² 0.97–0.99. Open access."
+    },
+    {
+     "label": "Tomic 2016, Int J Pharm",
+     "doi": "10.1016/j.ijpharm.2016.03.048",
+     "full": false,
+     "note": "Novartis Pharma AG, Basel, with the University of Auvergne. Accelerated flow-through test for peptide-loaded PLGA microspheres at pH 2 and 45 °C. Raising pH to 4 halved the erosion-phase rate without changing burst and lag; dropping to 40 °C slowed release threefold; buffer osmolality changed rate and mechanism. Flow-through beat dialysis and sample-and-separate."
+    }
+   ]
+  }
+ ]
+}
