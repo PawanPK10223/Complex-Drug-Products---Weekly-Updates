@@ -9,7 +9,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#e8edf0);--mut:light-dark(#555c61,#9fb0ba);--red:light-dark(#e3120b,#ff5b50);--sl:light-dark(#2e6f8e,#86bdd8);--pan:light-dark(#e3ecf0,#18262e);--rule:light-dark(#cfd8dd,#2b3b45)}
+/* Palette after the NPG (Nature journals) figure colours: navy #3C5488, red #E64B35, teal #00A087, cyan #4DBBD5, salmon #F39B7F, lavender #8491B4, mint #91D1C2; text-safe shades where needed */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1722);--ink:light-dark(#1b1f2a,#e7ecf3);--mut:light-dark(#525a66,#a3afbf);--navy:light-dark(#3C5488,#a9b9ea);--red:light-dark(#E64B35,#ff7a66);--redt:light-dark(#B8341F,#ff9b8a);--teal:light-dark(#00796A,#74d6c2);--sl:light-dark(#2f5d9e,#93b6ee);--pc:light-dark(#EBEFF7,#18223a);--pp:light-dark(#E3F4F0,#10302a);--pan:light-dark(#EEF1F8,#151e2e);--rule:light-dark(#d6dce6,#2a3546)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
@@ -27,25 +28,29 @@ pre,.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}html
 <body>
 
 <style>
-.top{padding-bottom:4px}
-.tag{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:14px;padding:6px 12px;margin-top:20px}
-h1{font-size:clamp(30px,4.6vw,46px);margin:14px 0 10px}
-.lede{max-width:68ch;font-size:17px;margin:0 0 18px}
-.stats{display:flex;flex-wrap:wrap;gap:10px 36px;margin:0 0 14px;padding:0;list-style:none}
-.stats b{display:block;font:600 32px/1 "Source Serif 4",Georgia,serif;color:var(--red)}
-.stats span{font-size:14px;color:var(--mut)}
-.note{font-size:14px;color:var(--mut);margin:0 0 14px;max-width:80ch}
+.band{background:light-dark(#3C5488,#1d2a4a);color:#fff}
+.top{padding-bottom:8px}
+.tag{display:inline-block;background:#DC0000;color:#fff;font-weight:600;font-size:14px;padding:6px 12px;margin-top:22px}
+h1{font-size:clamp(30px,4.6vw,46px);margin:14px 0 10px;color:#fff}
+.lede{max-width:68ch;font-size:17px;margin:0 0 20px;color:#e8edf7}
+.stats{display:flex;flex-wrap:wrap;gap:10px 40px;margin:0 0 16px;padding:0;list-style:none}
+.stats b{display:block;font:600 34px/1 "Source Serif 4",Georgia,serif}
+.stats li:nth-child(1) b{color:#91D1C2}.stats li:nth-child(2) b{color:#F7B29E}.stats li:nth-child(3) b{color:#7FD0E3}.stats li:nth-child(4) b{color:#ffffff}
+.stats span{font-size:14px;color:#d3dbec}
+.note{font-size:14px;color:#cdd6ea;margin:0 0 16px;max-width:80ch}
+.note em{color:#ffd0c6}
 </style>
-<header class="top wrap">
+<div class="band"><header class="top wrap">
   <span class="tag">Weekly reading log</span>
   <h1>LAI Suspension &amp; PLGA Literature Log</h1>
   <p class="lede">Four papers every Friday evening: three on drug-crystal suspensions and one on PLGA microspheres, each tying formulation choices to in vitro or in vivo performance, with who did the work.</p>
   <ul class="stats" id="stats" aria-label="Log totals"></ul>
   <p class="note">Papers marked <em>(not read in full)</em> were summarized from the abstract and record only. Check an exact number against the paper before you reuse it.</p>
-</header>
+</header></div>
 
 <style>
-nav.tabs{background:var(--bg);border-bottom:1px solid var(--rule);border-top:2px solid var(--ink)}
+nav.tabs{background:var(--bg);border-bottom:1px solid var(--rule);box-shadow:0 1px 0 var(--rule)}
+.tl .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-inline-end:7px;vertical-align:1px}
 @media(min-width:900px){nav.tabs{position:sticky;top:0;z-index:5}}
 .tl{display:flex;gap:2px;overflow-x:auto;scrollbar-width:thin}
 .tl button{flex:none;background:none;border:0;border-bottom:3px solid transparent;padding:10px 14px 8px;min-height:48px;text-align:start;cursor:pointer;line-height:1.25}
@@ -63,21 +68,29 @@ main.wrap{padding-top:28px;padding-bottom:56px}
 .wdate{color:var(--mut);margin:0 0 6px;font-size:15px}
 h2{font-size:clamp(26px,3.4vw,38px);margin:0 0 12px}
 .intro{max-width:72ch;font-size:17px;margin:0 0 24px}
-.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));border-top:2px solid var(--ink);border-inline-start:1px solid var(--rule);margin-bottom:28px}
-.card{display:flex;flex-direction:column;gap:7px;padding:14px 16px 18px;border-bottom:1px solid var(--rule);border-inline-end:1px solid var(--rule);color:inherit;text-decoration:none}
+.wdate i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--wk);margin-inline-end:8px}
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;border-top:4px solid var(--wk,var(--navy));padding-top:14px;margin-bottom:30px}
+.card{display:flex;flex-direction:column;gap:7px;padding:14px 16px 18px;border-radius:6px;color:inherit;text-decoration:none}
+.card.crystal{background:var(--pc)}.card.plga{background:var(--pp)}
 .card:hover strong{text-decoration:underline}
 .card strong{font:600 19px/1.2 "Source Serif 4",Georgia,serif}
 .card .org{font-size:14px;color:var(--mut)}
 .card .tk{font-size:15px}
 .badges{display:flex;flex-wrap:wrap;gap:6px}
 .b{display:inline-block;font-size:13px;font-weight:600;line-height:1.4;padding:1px 8px;border-radius:3px;white-space:nowrap}
-.b.crystal{background:var(--sl);color:var(--bg)}
-.b.plga{background:var(--ink);color:var(--bg)}
-.b.k{border:1px solid var(--rule);color:var(--mut);font-weight:600}
-.paper{max-width:860px;padding:30px 0 10px;border-top:1px solid var(--rule)}
+.b.crystal{background:var(--navy);color:var(--bg)}
+.b.plga{background:var(--teal);color:var(--bg)}
+.b.k{background:var(--pan);color:var(--mut)}
+.b.k-Industry{background:light-dark(#FBE3DE,#4a1f19);color:light-dark(#A8321F,#ffb4a6)}
+.b.k-Academic{background:light-dark(#DDF1F7,#12343d);color:light-dark(#1F6F82,#9fdcec)}
+.b.k-Regulatory{background:light-dark(#ECEAF4,#262b45);color:light-dark(#4E5A8A,#c3c9ea)}
+.b.k-Collaboration{background:light-dark(#F9EBDC,#3a2a14);color:light-dark(#8A5A1E,#f0c48e)}
+.paper{max-width:860px;padding:28px 0 10px;border-top:3px solid var(--rule);margin-top:8px}
+.paper.crystal{border-top-color:var(--navy)}.paper.plga{border-top-color:var(--teal)}
+.paper dt{color:var(--navy)}.paper.plga dt{color:var(--teal)}
 .paper h3{font-size:clamp(22px,2.6vw,28px);margin:10px 0 10px}
 .cite{font-size:15px;color:var(--mut);margin:0 0 18px}
-.nr{font-style:italic;color:var(--red);white-space:nowrap}
+.nr{font-style:italic;color:var(--redt);white-space:nowrap}
 dl{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:12px 22px;margin:0}
 dt{font-weight:600}
 dd{margin:0}
@@ -85,22 +98,26 @@ dd p{margin:0}
 dd ul{margin:0;padding-inline-start:1.15em}
 dd li+li{margin-top:5px}
 dd .b{margin-inline-end:6px;vertical-align:1px}
-.why{background:var(--pan);padding:16px 20px;margin:20px 0}
-.why h4{margin:0 0 6px;font:600 15px/1.3 Inter,system-ui,sans-serif;color:var(--sl)}
+.why{background:var(--pc);padding:16px 20px;margin:20px 0;border-radius:6px}
+.plga .why{background:var(--pp)}
+.why h4{margin:0 0 6px;font:600 15px/1.3 Inter,system-ui,sans-serif;color:var(--navy)}
+.plga .why h4{color:var(--teal)}
 .why p{margin:0;font-size:17px}
 @media(max-width:640px){dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:14px}}
 .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 18px}
 .chip{border:1px solid var(--rule);background:none;border-radius:999px;padding:8px 16px;min-height:44px;cursor:pointer}
-.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip[aria-pressed=true]{background:var(--navy);color:var(--bg);border-color:var(--navy)}
 .tools input{font-size:16px;padding:10px 12px;min-height:44px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:4px;flex:1 1 220px;max-width:380px}
 .count{font-size:14px;color:var(--mut);margin:0 0 8px}
 table{width:100%;border-collapse:collapse}
 th,td{text-align:start;vertical-align:top;padding:11px 14px 11px 0;border-bottom:1px solid var(--rule)}
-th{font-size:14px;color:var(--mut);font-weight:600;border-bottom:2px solid var(--ink)}
+th{font-size:14px;color:var(--navy);font-weight:600;border-bottom:2px solid var(--navy)}
 td .sub{display:block;font-size:14px;color:var(--mut)}
 td ul{margin:0;padding-inline-start:1.1em}
-.bar{display:flex;align-items:center;gap:8px;white-space:nowrap}.bar i{display:block;height:8px;background:var(--red);border-radius:1px}
-.foot{border-top:2px solid var(--ink);padding:16px 0 40px;font-size:14px;color:var(--mut)}
+.bar{display:flex;align-items:center;gap:8px;white-space:nowrap}.bar i{display:block;height:8px;background:var(--red);border-radius:2px}
+.bar i.t-Academic{background:#4DBBD5}.bar i.t-Regulatory{background:#8491B4}
+.foot{border-top:4px solid var(--navy);background:var(--pan);padding:18px 20px 40px;font-size:14px;color:var(--mut)}
+.foot strong{color:var(--navy)}
 .foot p{margin:0;max-width:80ch}
 </style>
 <main class="wrap" id="view" aria-live="polite"><p class="count">Loading the log…</p></main>
@@ -128,7 +145,15 @@ const first=p=>String(p.authors).split(',')[0].trim().replace(/\s+\S+$/,'');
 const lab=p=>first(p)+' '+p.year;
 const NR='<span class="nr">(not read in full)</span>';
 const block=a=>Array.isArray(a)?'<ul>'+a.map(x=>'<li>'+E(x)+'</li>').join('')+'</ul>':'<p>'+E(a)+'</p>';
-const badge=p=>`<b class="b ${p.cat==='plga'?'plga':'crystal'}">${E(CAT[p.cat]||p.cat)}</b><b class="b k">${E(p.kind)}</b>`;
+const KINDS=['Industry','Academic','Regulatory','Collaboration'];
+const kc=k=>KINDS.includes(k)?' k-'+k:'';
+const catc=p=>p.cat==='plga'?'plga':'crystal';
+const catB=p=>`<b class="b ${catc(p)}">${E(CAT[p.cat]||p.cat)}</b>`;
+const kindB=k=>`<b class="b k${kc(k)}">${E(k)}</b>`;
+const badge=p=>catB(p)+kindB(p.kind);
+const WK=['#3C5488','#00A087','#E64B35','#4DBBD5','#8491B4','#F39B7F','#7E6148','#91D1C2'];
+const ASC=W.slice().reverse();
+const wcol=w=>WK[Math.max(0,ASC.indexOf(w))%WK.length];
 const orgNames=p=>(p.orgs||[]).map(o=>o.name).join('; ');
 const wid=w=>'week-'+w.date;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -150,7 +175,7 @@ document.getElementById('stats').innerHTML=[
 ].map(([n,t])=>`<li><b>${n}</b><span>${E(t)}</span></li>`).join('');
 
 const S={q:'',cat:'all'};
-const views=[...W.map(w=>({id:wid(w),tab:`${E(shortD(w.date))}<small>${E(w.short||w.theme)}</small>`})),
+const views=[...W.map(w=>({id:wid(w),tab:`<i class="dot" style="background:${wcol(w)}"></i>${E(shortD(w.date))}<small>${E(w.short||w.theme)}</small>`})),
   {sep:true},
   {id:'all-papers',tab:`All papers<small>${all.length} so far</small>`},
   {id:'whos-who',tab:`Who’s who<small>${orgs.length} groups</small>`}];
@@ -159,7 +184,7 @@ const tl=document.getElementById('tl');
 const view=document.getElementById('view');
 tl.innerHTML=views.map(v=>v.sep?'<span class="sep" aria-hidden="true"></span>':`<button role="tab" id="t-${v.id}" data-v="${v.id}" aria-selected="false" aria-controls="view">${v.tab}</button>`).join('');
 
-const card=p=>`<a class="card" href="#${wid(p.w)}" data-go="${wid(p.w)}" data-p="${E(p.id)}">
+const card=p=>`<a class="card ${catc(p)}" href="#${wid(p.w)}" data-go="${wid(p.w)}" data-p="${E(p.id)}">
   <span class="badges">${badge(p)}</span>
   <strong>${E(p.heading)}</strong>
   <span class="org">${E(orgNames(p))} · ${E(p.journal)} ${E(p.year)}</span>
@@ -168,7 +193,7 @@ const card=p=>`<a class="card" href="#${wid(p.w)}" data-go="${wid(p.w)}" data-p=
 const paper=p=>{
   const cite=`${E(p.authors)} ${E(p.title)} <i>${E(p.journal)}.</i> ${E(p.year)};${E(p.ref)}. <a href="${doi(p.doi)}">${E(lab(p))}</a>${p.full?'':' '+NR}.${p.access?' '+E(p.access):''}${p.pmc?` <a href="https://pmc.ncbi.nlm.nih.gov/articles/${E(p.pmc)}/">Free in PubMed Central</a>.`:''}`;
   const next=(p.next||[]).map(n=>`<li><a href="${doi(n.doi)}">${E(n.label)}</a>${n.full?'':' '+NR}: ${E(n.note)}</li>`).join('');
-  return `<article class="paper" id="p-${E(p.id)}">
+  return `<article class="paper ${catc(p)}" id="p-${E(p.id)}">
   <span class="badges">${badge(p)}</span>
   <h3>${E(p.heading)}</h3>
   <p class="cite">${cite}</p>
@@ -188,11 +213,11 @@ const paper=p=>{
 
 const weekView=w=>{
   const ps=all.filter(p=>p.w===w);
-  return `<p class="wdate">Week of ${E(longD(w.date))}</p>
+  return `<div style="--wk:${wcol(w)}"><p class="wdate"><i></i>Week of ${E(longD(w.date))}</p>
   <h2>${E(w.theme)}</h2>
   <p class="intro">${E(w.intro)}</p>
   <div class="glance">${ps.map(card).join('')}</div>
-  ${ps.map(paper).join('')}`;
+  ${ps.map(paper).join('')}</div>`;
 };
 
 const rowMatch=p=>{
@@ -207,8 +232,8 @@ const allRows=()=>{
   document.getElementById('rows').innerHTML=rows.map(p=>`<tr>
     <td><a href="#${wid(p.w)}" data-go="${wid(p.w)}" data-p="${E(p.id)}">${E(p.heading)}</a><span class="sub">${E(lab(p))}, ${E(p.journal)}${p.full?'':' · not read in full'}</span></td>
     <td>${E(orgNames(p))}</td>
-    <td>${E(p.kind)}</td>
-    <td>${E(CAT[p.cat]||p.cat)}</td>
+    <td>${kindB(p.kind)}</td>
+    <td>${catB(p)}</td>
     <td>${E(shortD(p.w.date))}<span class="sub">${E(p.w.short||p.w.theme)}</span></td></tr>`).join('')||'<tr><td colspan="5">No papers match.</td></tr>';
 };
 const allView=()=>`<h2>All papers</h2>
@@ -227,9 +252,9 @@ const whoView=()=>{
   <table class="stack"><thead><tr><th>Organization</th><th>Type</th><th>Category</th><th>Papers</th><th>Main topics</th></tr></thead><tbody>
   ${orgs.map(o=>`<tr>
     <td><strong>${E(o.name)}</strong></td>
-    <td>${E(o.type)}</td>
+    <td>${kindB(o.type)}</td>
     <td>${E([...o.cats].map(c=>CAT[c]||c).join('; '))}</td>
-    <td><span class="bar"><i style="width:${Math.round(o.papers.length/max*60)+8}px"></i>${o.papers.length}</span>${o.papers.map(p=>`<a href="#${wid(p.w)}" data-go="${wid(p.w)}" data-p="${E(p.id)}">${E(lab(p))}</a>`).join(', ')}</td>
+    <td><span class="bar"><i class="t-${E(o.type)}" style="width:${Math.round(o.papers.length/max*60)+8}px"></i>${o.papers.length}</span>${o.papers.map(p=>`<a href="#${wid(p.w)}" data-go="${wid(p.w)}" data-p="${E(p.id)}">${E(lab(p))}</a>`).join(', ')}</td>
     <td><ul>${o.papers.map(p=>`<li>${E(p.heading)}</li>`).join('')}</ul></td></tr>`).join('')}
   </tbody></table>`;
 };
