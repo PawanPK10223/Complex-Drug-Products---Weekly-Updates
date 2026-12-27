@@ -1,6 +1,6 @@
 # LAI Suspension & PLGA Literature Log
 
-A weekly reading log of published research on long-acting injectable (LAI) drug-crystal suspensions and PLGA microspheres. Each week adds four papers (three drug-crystal suspension studies and one PLGA microsphere study), each tying formulation choices to in vitro or in vivo performance, with who did the work.
+A weekly reading log of published research on long-acting injectable (LAI) drug-crystal suspensions, PLGA microspheres and subcutaneous absorption. Each week adds six papers: three drug-crystal suspension studies, one PLGA microsphere study and two on subcutaneous absorption of small and large molecules (in vitro, in vivo and in silico approaches, and guidelines), with who did the work.
 
 **Read it here:** https://pawanpk10223.github.io/Complex-Drug-Products---Weekly-Updates/
 

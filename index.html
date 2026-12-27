@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LAI Suspension &amp; PLGA Literature Log</title>
-<meta name="claude:search" content="A tabbed weekly reading log of published papers on long-acting injectable drug-crystal suspensions and PLGA microspheres. Each week tab shows four paper cards and full summaries: who did the study, what was varied, methods, key findings, why it matters and what to read next. Other tabs list every paper with filters and a who's-who table of companies and labs. Styled like a newspaper weekly digest.">
+<meta name="claude:search" content="A tabbed weekly reading log of published papers on long-acting injectable drug-crystal suspensions, PLGA microspheres and subcutaneous absorption. Each week tab shows four paper cards and full summaries: who did the study, what was varied, methods, key findings, why it matters and what to read next. Other tabs list every paper with filters and a who's-who table of companies and labs. Styled like a newspaper weekly digest.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
 <style>
 /* Palette after the NPG (Nature journals) figure colours: navy #3C5488, red #E64B35, teal #00A087, cyan #4DBBD5, salmon #F39B7F, lavender #8491B4, mint #91D1C2; text-safe shades where needed */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1722);--ink:light-dark(#1b1f2a,#e7ecf3);--mut:light-dark(#525a66,#a3afbf);--navy:light-dark(#3C5488,#a9b9ea);--red:light-dark(#E64B35,#ff7a66);--redt:light-dark(#B8341F,#ff9b8a);--teal:light-dark(#00796A,#74d6c2);--sl:light-dark(#2f5d9e,#93b6ee);--pc:light-dark(#EBEFF7,#18223a);--pp:light-dark(#E3F4F0,#10302a);--pan:light-dark(#EEF1F8,#151e2e);--rule:light-dark(#d6dce6,#2a3546)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1722);--ink:light-dark(#1b1f2a,#e7ecf3);--mut:light-dark(#525a66,#a3afbf);--navy:light-dark(#3C5488,#a9b9ea);--red:light-dark(#E64B35,#ff7a66);--redt:light-dark(#B8341F,#ff9b8a);--teal:light-dark(#00796A,#74d6c2);--sl:light-dark(#2f5d9e,#93b6ee);--pc:light-dark(#EBEFF7,#18223a);--pp:light-dark(#E3F4F0,#10302a);--brn:light-dark(#7E6148,#dcc3a8);--ps:light-dark(#F4EEE8,#2a2119);--pan:light-dark(#EEF1F8,#151e2e);--rule:light-dark(#d6dce6,#2a3546)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
@@ -43,7 +43,7 @@ h1{font-size:clamp(30px,4.6vw,46px);margin:14px 0 10px;color:#fff}
 <div class="band"><header class="top wrap">
   <span class="tag">Weekly reading log</span>
   <h1>LAI Suspension &amp; PLGA Literature Log</h1>
-  <p class="lede">Four papers every Friday evening: three on drug-crystal suspensions and one on PLGA microspheres, each tying formulation choices to in vitro or in vivo performance, with who did the work.</p>
+  <p class="lede">Six papers every Friday evening: three on drug-crystal suspensions, one on PLGA microspheres and two on subcutaneous absorption, each tying formulation or physiology to in vitro, in vivo or in silico performance, with who did the work.</p>
   <ul class="stats" id="stats" aria-label="Log totals"></ul>
   <p class="note">Papers marked <em>(not read in full)</em> were summarized from the abstract and record only. Check an exact number against the paper before you reuse it.</p>
 </header></div>
@@ -71,7 +71,7 @@ h2{font-size:clamp(26px,3.4vw,38px);margin:0 0 12px}
 .wdate i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--wk);margin-inline-end:8px}
 .glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;border-top:4px solid var(--wk,var(--navy));padding-top:14px;margin-bottom:30px}
 .card{display:flex;flex-direction:column;gap:7px;padding:14px 16px 18px;border-radius:6px;color:inherit;text-decoration:none}
-.card.crystal{background:var(--pc)}.card.plga{background:var(--pp)}
+.card.crystal{background:var(--pc)}.card.plga{background:var(--pp)}.card.sc{background:var(--ps)}
 .card:hover strong{text-decoration:underline}
 .card strong{font:600 19px/1.2 "Source Serif 4",Georgia,serif}
 .card .org{font-size:14px;color:var(--mut)}
@@ -80,14 +80,16 @@ h2{font-size:clamp(26px,3.4vw,38px);margin:0 0 12px}
 .b{display:inline-block;font-size:13px;font-weight:600;line-height:1.4;padding:1px 8px;border-radius:3px;white-space:nowrap}
 .b.crystal{background:var(--navy);color:var(--bg)}
 .b.plga{background:var(--teal);color:var(--bg)}
+.b.sc{background:var(--brn);color:var(--bg)}
+.b.ap{background:transparent;border:1px solid var(--rule);color:var(--mut);font-weight:400}
 .b.k{background:var(--pan);color:var(--mut)}
 .b.k-Industry{background:light-dark(#FBE3DE,#4a1f19);color:light-dark(#A8321F,#ffb4a6)}
 .b.k-Academic{background:light-dark(#DDF1F7,#12343d);color:light-dark(#1F6F82,#9fdcec)}
 .b.k-Regulatory{background:light-dark(#ECEAF4,#262b45);color:light-dark(#4E5A8A,#c3c9ea)}
 .b.k-Collaboration{background:light-dark(#F9EBDC,#3a2a14);color:light-dark(#8A5A1E,#f0c48e)}
 .paper{max-width:860px;padding:28px 0 10px;border-top:3px solid var(--rule);margin-top:8px}
-.paper.crystal{border-top-color:var(--navy)}.paper.plga{border-top-color:var(--teal)}
-.paper dt{color:var(--navy)}.paper.plga dt{color:var(--teal)}
+.paper.crystal{border-top-color:var(--navy)}.paper.plga{border-top-color:var(--teal)}.paper.sc{border-top-color:var(--brn)}
+.paper dt{color:var(--navy)}.paper.plga dt{color:var(--teal)}.paper.sc dt{color:var(--brn)}
 .paper h3{font-size:clamp(22px,2.6vw,28px);margin:10px 0 10px}
 .cite{font-size:15px;color:var(--mut);margin:0 0 18px}
 .nr{font-style:italic;color:var(--redt);white-space:nowrap}
@@ -100,8 +102,10 @@ dd li+li{margin-top:5px}
 dd .b{margin-inline-end:6px;vertical-align:1px}
 .why{background:var(--pc);padding:16px 20px;margin:20px 0;border-radius:6px}
 .plga .why{background:var(--pp)}
+.sc .why{background:var(--ps)}
 .why h4{margin:0 0 6px;font:600 15px/1.3 Inter,system-ui,sans-serif;color:var(--navy)}
 .plga .why h4{color:var(--teal)}
+.sc .why h4{color:var(--brn)}
 .why p{margin:0;font-size:17px}
 @media(max-width:640px){dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:14px}}
 .tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 18px}
@@ -139,18 +143,21 @@ const doi=d=>'https://doi.org/'+String(d).replace(/[()#?]/g,c=>({'(':'%28',')':'
 const day=iso=>{const [y,m,d]=String(iso).split('-').map(Number);return new Date(y,m-1,d)};
 const longD=iso=>day(iso).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
 const shortD=iso=>day(iso).toLocaleDateString('en-US',{month:'short',day:'numeric'});
-const CAT={crystal:'Drug-crystal suspension',plga:'PLGA microspheres'};
+const CAT={crystal:'Drug-crystal suspension',plga:'PLGA microspheres',sc:'Subcutaneous absorption'};
 const all=W.flatMap(w=>w.papers.map((p,i)=>({...p,w,i})));
-const first=p=>String(p.authors).split(',')[0].trim().replace(/\s+\S+$/,'');
+const first=p=>{const a=String(p.authors).split(',')[0].trim();return /\s[A-Z]{1,4}$/.test(a)?a.replace(/\s+[A-Z]{1,4}$/,''):a};
+const safeUrl=u=>/^https?:\/\//i.test(String(u||''))?String(u):'';
+const link=x=>x.doi?doi(x.doi):safeUrl(x.url);
 const lab=p=>first(p)+' '+p.year;
 const NR='<span class="nr">(not read in full)</span>';
 const block=a=>Array.isArray(a)?'<ul>'+a.map(x=>'<li>'+E(x)+'</li>').join('')+'</ul>':'<p>'+E(a)+'</p>';
 const KINDS=['Industry','Academic','Regulatory','Collaboration'];
 const kc=k=>KINDS.includes(k)?' k-'+k:'';
-const catc=p=>p.cat==='plga'?'plga':'crystal';
+const catc=p=>p.cat==='plga'?'plga':p.cat==='sc'?'sc':'crystal';
 const catB=p=>`<b class="b ${catc(p)}">${E(CAT[p.cat]||p.cat)}</b>`;
 const kindB=k=>`<b class="b k${kc(k)}">${E(k)}</b>`;
-const badge=p=>catB(p)+kindB(p.kind);
+const apB=p=>(Array.isArray(p.approach)?p.approach:[]).map(a=>`<b class="b ap">${E(a)}</b>`).join('');
+const badge=p=>catB(p)+kindB(p.kind)+apB(p);
 const WK=['#3C5488','#00A087','#E64B35','#4DBBD5','#8491B4','#F39B7F','#7E6148','#91D1C2'];
 const ASC=W.slice().reverse();
 const wcol=w=>WK[Math.max(0,ASC.indexOf(w))%WK.length];
@@ -191,8 +198,8 @@ const card=p=>`<a class="card ${catc(p)}" href="#${wid(p.w)}" data-go="${wid(p.w
   <span class="tk">${E(p.takeaway)}</span></a>`;
 
 const paper=p=>{
-  const cite=`${E(p.authors)} ${E(p.title)} <i>${E(p.journal)}.</i> ${E(p.year)};${E(p.ref)}. <a href="${doi(p.doi)}">${E(lab(p))}</a>${p.full?'':' '+NR}.${p.access?' '+E(p.access):''}${p.pmc?` <a href="https://pmc.ncbi.nlm.nih.gov/articles/${E(p.pmc)}/">Free in PubMed Central</a>.`:''}`;
-  const next=(p.next||[]).map(n=>`<li><a href="${doi(n.doi)}">${E(n.label)}</a>${n.full?'':' '+NR}: ${E(n.note)}</li>`).join('');
+  const cite=`${E(p.authors)} ${E(p.title)} <i>${E(p.journal)}.</i> ${E(p.year)};${E(p.ref)}. <a href="${E(link(p))}">${E(lab(p))}</a>${p.full?'':' '+NR}.${p.access?' '+E(p.access):''}${p.pmc?` <a href="https://pmc.ncbi.nlm.nih.gov/articles/${E(p.pmc)}/">Free in PubMed Central</a>.`:''}`;
+  const next=(p.next||[]).map(n=>`<li><a href="${E(link(n))}">${E(n.label)}</a>${n.full?'':' '+NR}: ${E(n.note)}</li>`).join('');
   return `<article class="paper ${catc(p)}" id="p-${E(p.id)}">
   <span class="badges">${badge(p)}</span>
   <h3>${E(p.heading)}</h3>
@@ -224,7 +231,7 @@ const rowMatch=p=>{
   if(S.cat!=='all'&&p.cat!==S.cat)return false;
   const q=S.q.trim().toLowerCase();
   if(!q)return true;
-  return [p.heading,p.title,p.authors,p.journal,p.year,orgNames(p),p.kind,p.context,p.w.theme].join(' ').toLowerCase().includes(q);
+  return [p.heading,p.title,p.authors,p.journal,p.year,orgNames(p),p.kind,p.context,p.w.theme,(p.approach||[]).join(' ')].join(' ').toLowerCase().includes(q);
 };
 const allRows=()=>{
   const rows=all.filter(rowMatch);
@@ -239,7 +246,7 @@ const allRows=()=>{
 const allView=()=>`<h2>All papers</h2>
   <p class="intro">Every paper in the log, newest week first. Pick a category or type a drug, company, author or method.</p>
   <div class="tools" role="group" aria-label="Filter papers">
-    ${[['all','All'],['crystal','Drug-crystal suspensions'],['plga','PLGA microspheres']].map(([k,t])=>`<button class="chip" data-cat="${k}" aria-pressed="${S.cat===k}">${t}</button>`).join('')}
+    ${[['all','All'],['crystal','Drug-crystal suspensions'],['plga','PLGA microspheres'],['sc','Subcutaneous absorption']].map(([k,t])=>`<button class="chip" data-cat="${k}" aria-pressed="${S.cat===k}">${t}</button>`).join('')}
     <input id="q" type="search" placeholder="Search drug, company, author…" aria-label="Search papers" value="${E(S.q)}">
   </div>
   <p class="count" id="cnt"></p>
@@ -296,7 +303,7 @@ addEventListener('hashchange',render);
 
 const start=d=>{
   if(d&&typeof d.q==='string')S.q=d.q;
-  if(d&&['all','crystal','plga'].includes(d.cat))S.cat=d.cat;
+  if(d&&['all','crystal','plga','sc'].includes(d.cat))S.cat=d.cat;
   render();
 };
 try{window.claude?.hot?.snapshot?.(()=>({q:S.q,cat:S.cat}))}catch(err){}
