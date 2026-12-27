@@ -2,7 +2,7 @@
 
 A weekly reading log of published research on long-acting injectable (LAI) drug-crystal suspensions and PLGA microspheres. Each week adds four papers (three drug-crystal suspension studies and one PLGA microsphere study), each tying formulation choices to in vitro or in vivo performance, with who did the work.
 
-**Read it here:** https://pawanpk10223.github.io/lai-reading-log/
+**Read it here:** https://pawanpk10223.github.io/Complex-Drug-Products---Weekly-Updates/
 
 ## How the site is built
 
